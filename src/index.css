@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --color-navy: #0F1D38;
+  --color-gold: #D4AF37;
+  --color-champagne: #F1E5AC;
+  --color-offwhite: #F8F8F8;
+}
+
+@layer base {
+  body {
+    @apply bg-offwhite text-navy font-sans antialiased selection:bg-gold/30;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-serif tracking-tight;
+  }
+}
+
+.glass-nav {
+  @apply bg-navy/90 backdrop-blur-md border-b border-gold/10;
+}
+
+.gold-gradient-text {
+  @apply bg-gradient-to-r from-gold via-champagne to-gold bg-clip-text text-transparent;
+}
+
+.btn-gold {
+  @apply px-8 py-3 bg-gold text-navy font-medium tracking-widest uppercase text-xs transition-all duration-300 hover:bg-champagne hover:scale-105 active:scale-95;
+}
+
+.btn-outline-gold {
+  @apply px-8 py-3 border border-gold text-gold font-medium tracking-widest uppercase text-xs transition-all duration-300 hover:bg-gold hover:text-navy active:scale-95;
+}
+
+.section-padding {
+  @apply py-24 px-6 md:px-12 lg:px-24;
+}
